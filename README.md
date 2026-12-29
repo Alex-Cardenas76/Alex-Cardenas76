@@ -1,16 +1,25 @@
-## Hi there 👋
+# ¡Hola! Soy Alexander Cardenas 👋
 
-<!--
-**Alex-Cardenas76/Alex-Cardenas76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer
 
-Here are some ideas to get you started:
+Desarrollo aplicaciones web, desde interfaces de usuario hasta APIs y servicios backend, utilizando tecnologías modernas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías
+
+- **Backend:** Node.js, TypeScript, NestJS , Java, Python, JavaScript
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Css, Html
+- **Database:** PostgreSQL, MySQL, Supabase
+- **Tools:** Prisma, Git, GitHub, Postman
+
+### 🚀 Proyectos destacados
+
+- **[SIPES](https://github.com/Alex-Cardenas76/sipes-portafolio)** – Sistema web para la gestión de pedidos.
+- **[Barbería Reservas](https://github.com/Alex-Cardenas76/Barberia_Reservas)** – Sistema de gestión de reservas.
+- **[Farmacia Nova](https://github.com/Alex-Cardenas76/farmacia-nova)** – Sistema de punto de venta.
+- **[CinemaLite](https://github.com/Alex-Cardenas76/CinemaLite)** – Aplicación web de consulta de películas.
+
+### 📫 Contacto
+
+- **GitHub:** [Alex-Cardenas76](https://github.com/Alex-Cardenas76)
+- **LinkedIn:** [Alexander Cardenas Alhuay](https://www.linkedin.com/in/alexander-david-cardenas-alhuay-803503321/)
+- **Email:** alexandercardenas50x@gmail.com
